@@ -1,0 +1,5 @@
+Developed a collection of PyTorch image-classification projects spanning an MNIST multilayer perceptron, a CIFAR-10 convolutional neural network, and VGG16 transfer learning for five flower classes. Implemented data loading and preprocessing, model training, validation/checkpointing, and per-class test evaluation, with optional CUDA acceleration.
+
+
+
+PyTorch image-classification projects covering MNIST with an MLP, CIFAR-10 with a CNN, and flower classification using VGG16 transfer learning.

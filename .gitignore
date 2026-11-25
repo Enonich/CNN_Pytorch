@@ -1,0 +1,4 @@
+# Downloaded datasets
+/mnist-mlp/data/
+/cifar-cnn/data/
+/transfer_learning/flower_photos/
