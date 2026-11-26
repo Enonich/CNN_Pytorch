@@ -1,6 +1,6 @@
 # PyTorch Image Classification Projects
 
-This codebase is a collection of three independent Jupyter notebook projects exploring image classification with PyTorch. The projects progress from a fully connected network to convolutional and transfer-learning approaches, using MNIST digits, CIFAR-10 objects, and flower photographs.
+This codebase is a collection of four independent Jupyter notebook projects exploring image classification with PyTorch. The projects progress from a fully connected network to convolutional and transfer-learning approaches, using MNIST digits, CIFAR-10 objects, and flower photographs.
 
 ## Project gallery
 
@@ -23,11 +23,13 @@ This codebase is a collection of three independent Jupyter notebook projects exp
 
 [`cifar-cnn/cifar10_cnn_.ipynb`](./cifar-cnn/cifar10_cnn_.ipynb) builds a CNN with convolution, max-pooling, fully connected, and dropout layers to classify ten categories of small color images. It includes data augmentation, validation-based checkpointing, test metrics, and prediction visualization.
 
-### Flower Classification: Transfer Learning
+### Transfer Learning: Flower Classification with VGG16
 
 [`transfer_learning/Transfer_Learning.ipynb`](./transfer_learning/Transfer_Learning.ipynb) adapts an ImageNet-pretrained VGG16 model to classify five flower categories. The convolutional feature extractor is frozen, and the classifier is adapted and trained for the flower task.
 
-[`transfer_learning/Transfer_Learning_colab.ipynb`](./transfer_learning/Transfer_Learning_colab.ipynb) is the Colab-based experiment notebook. It compares transfer learning with ImageNet-pretrained VGG16 and ResNet-18, includes improved image transforms, fine-tuning and early stopping, test evaluation, and side-by-side confusion matrices.
+### Transfer-Learning Experiment: VGG16 vs. ResNet-18
+
+[`transfer_learning/Transfer_Learning_colab.ipynb`](./transfer_learning/Transfer_Learning_colab.ipynb) is the Colab-based experiment notebook. It compares transfer learning with ImageNet-pretrained VGG16 and ResNet-18, including improved image transforms, fine-tuning, early stopping, test evaluation, and side-by-side confusion matrices.
 
 ## Running the notebooks
 
